@@ -18,6 +18,7 @@ jobs:
         with:
           sdk: given
           cli: latest
+          combine: true
 
   package:
     name: Package builds
